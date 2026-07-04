@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{21F82AA9-47D9-4422-8E58-ECDE77F65791}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SheraType.Core", "src\SheraType.Core\SheraType.Core.csproj", "{CE60A990-86F3-47DC-BDF8-A55EBAB9C7C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SheraType.App", "src\SheraType.App\SheraType.App.csproj", "{98EB8A1D-9936-4CC9-9269-2C1711D79059}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE60A990-86F3-47DC-BDF8-A55EBAB9C7C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE60A990-86F3-47DC-BDF8-A55EBAB9C7C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE60A990-86F3-47DC-BDF8-A55EBAB9C7C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE60A990-86F3-47DC-BDF8-A55EBAB9C7C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98EB8A1D-9936-4CC9-9269-2C1711D79059}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98EB8A1D-9936-4CC9-9269-2C1711D79059}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98EB8A1D-9936-4CC9-9269-2C1711D79059}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98EB8A1D-9936-4CC9-9269-2C1711D79059}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CE60A990-86F3-47DC-BDF8-A55EBAB9C7C1} = {21F82AA9-47D9-4422-8E58-ECDE77F65791}
+		{98EB8A1D-9936-4CC9-9269-2C1711D79059} = {21F82AA9-47D9-4422-8E58-ECDE77F65791}
+	EndGlobalSection
+EndGlobal
